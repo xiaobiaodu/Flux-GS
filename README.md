@@ -23,6 +23,7 @@ Welcome to **watch** 👀 this repository for the latest updates.
 
 
 
+**We release Mobile-4DGS, which is a better version of Flux-GS for both 3D and 4D tasks. Mobile rendered is also released. Please check here[[Mobile-4DGS](https://github.com/xiaobiaodu/Mobile-4DGS)]**
 
 
 ✅ **[2026.6.30]** : You are free to use the ideas of Flux-GS for commercial usage.
